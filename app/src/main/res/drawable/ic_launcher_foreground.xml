@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Clapperboard glyph from xplayer.svg, kept as a vector so the adaptive icon stays sharp at
+  every density. The source artwork uses a 48x48 viewBox; it is scaled to 54dp and centred
+  inside the 108dp adaptive canvas, which leaves the glyph inside the 72dp visible circle.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="1.125"
+        android:scaleY="1.125"
+        android:translateX="27"
+        android:translateY="27">
+
+        <!-- Body -->
+        <path
+            android:pathData="M44,16 H4 V42 H44 V16 Z"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Clapper lid -->
+        <path
+            android:pathData="M44,16 V6 H4 V16 H44 Z"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Lid stripes -->
+        <path
+            android:pathData="M26,6 L30,16"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M18,6 L22,16"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M10,6 L14,16"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M34,6 L38,16"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round" />
+
+        <!-- Title lines -->
+        <path
+            android:pathData="M12,24 H36"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M12,32 H24"
+            android:strokeWidth="4"
+            android:strokeColor="#333333"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

@@ -1,0 +1,19 @@
+*.iml
+.gradle
+/local.properties
+.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Release signing key. Never commit these: the remote points at a public upstream
+# repository. Back them up somewhere safe instead - losing the key means the app can
+# no longer be upgraded in place, only reinstalled from scratch.
+keystore/
+keystore.properties
+
+# WorkBuddy agent workspace (local session memory, not project source)
+.workbuddy/

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- White plate: the glyph itself is drawn in #333, so a dark background would swallow it. -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

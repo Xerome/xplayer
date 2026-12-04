@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Languages the app ships with. Only English and Simplified Chinese have resources,
+  so this list also drives the per-app language entry in the system settings on API 33+.
+  Keep it in sync with the values* resource directories.
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="zh-CN" />
+</locale-config>

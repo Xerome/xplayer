@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Monochrome layer for Android 13+ themed icons. The system only reads the alpha channel and
+  tints the shape itself, so the glyph is drawn solid black.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="1.125"
+        android:scaleY="1.125"
+        android:translateX="27"
+        android:translateY="27">
+
+        <path
+            android:pathData="M44,16 H4 V42 H44 V16 Z"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M44,16 V6 H4 V16 H44 Z"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M26,6 L30,16"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M18,6 L22,16"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M10,6 L14,16"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M34,6 L38,16"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M12,24 H36"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M12,32 H24"
+            android:strokeWidth="4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round" />
+    </group>
+</vector>
