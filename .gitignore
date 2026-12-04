@@ -17,3 +17,12 @@ keystore.properties
 
 # WorkBuddy agent workspace (local session memory, not project source)
 .workbuddy/
+
+# Local secrets and tooling output that must never reach the repository
+.env
+.env.*
+node_modules/
+*.log
+Thumbs.db
+*.jks
+*.keystore
