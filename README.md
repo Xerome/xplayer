@@ -2,6 +2,8 @@
 
 [English](README.en.md) | 简体中文
 
+> 源码与问题反馈：https://github.com/Xerome/xplayer
+
 一个**完全离线**的本地音视频播放器，基于 [mpv](https://mpv.io/) 内核。
 
 - 无网络权限，不联网上报任何数据

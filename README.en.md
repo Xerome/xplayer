@@ -2,6 +2,8 @@
 
 English | [简体中文](README.md)
 
+> Source code and issue tracker: https://github.com/Xerome/xplayer
+
 A **fully offline** audio and video player for Android, built on the [mpv](https://mpv.io/) engine.
 
 - No network permission, nothing is uploaded or reported
