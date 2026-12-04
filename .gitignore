@@ -9,9 +9,9 @@
 .cxx
 local.properties
 
-# Release signing key. Never commit these: the remote points at a public upstream
-# repository. Back them up somewhere safe instead - losing the key means the app can
-# no longer be upgraded in place, only reinstalled from scratch.
+# Release signing key. Never commit these: whoever holds the key can sign updates that
+# install over yours. Back it up somewhere safe instead - losing it means the app can no
+# longer be upgraded in place, only reinstalled from scratch.
 keystore/
 keystore.properties
 
